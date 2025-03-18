@@ -1,0 +1,10 @@
+{
+  "name": "cronwatch-daemon",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Scheduled job heartbeat monitor with Slack/Discord webhook alerts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test dist/*.test.js"
+  }
+}
