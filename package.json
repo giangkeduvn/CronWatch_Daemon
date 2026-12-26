@@ -1,6 +1,6 @@
 {
   "name": "cronwatch-daemon",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "type": "module",
   "description": "Scheduled job heartbeat monitor with Slack/Discord webhook alerts",
   "scripts": {
